@@ -125,3 +125,17 @@ nav {
   width: 100px;
   height: 32px;
 }
+
+.book {
+  width: 450px;
+  text-align: left;
+}
+
+.book .img {
+  width: 210px;
+  height: 284px;
+}
+
+.yellow {
+  color: #fdc843;
+}
