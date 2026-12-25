@@ -239,4 +239,33 @@ big {
   background: white;
   font-size: 14px;
 }
+.words {
+  width: 320px;
+}
+
+.reviews {
+ display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: 16px;
+  width: 560px;
+  height: 480px;
+  
+}
+
+.reviews > div {
+  width: 260px;
+  padding: 18px;
+  background: #1b3560;
+  color: white;
+  font-size: 14px;
+}
+
+.ava {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
 
