@@ -184,4 +184,17 @@ big {
   height: 80px;
   margin: 0 auto 10px;
 }
+.dark {
+  background: #1b3560;
+  color: white;
+}
+
+.white {
+  color: white;
+}
+
+.wide {
+  width: 380px;
+  height: 240px;
+}
 
