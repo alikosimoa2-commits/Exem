@@ -1,0 +1,104 @@
+       body{
+            margin:0;
+            font-family: "Lato",sans-serif;
+
+        }
+      .width{
+        display: flex;
+        background-color: rgb(226, 43, 43);
+      }
+      .width a{
+        color: black;
+        text-decoration: none;
+        font-size: 20px;
+        padding: 16px ;
+      }
+      .width a:hover{
+        background-color: #f1f1f1;
+        color: black;
+      }
+      .ver{
+        background-color: red;
+        color: white;
+        text-align: center;
+        padding: 140px;
+      }
+      .ver h1{
+        font-family: "Montserrat" sans-serif;
+        font-size: 80px;
+        font-weight: 400;
+        margin: 0;
+      }
+      .but{
+        display: inline-block;
+        text-decoration: none;
+        background-color: black;
+        text-decoration: none;
+        transition: 0.3s;
+        color: white;
+        border: none;
+        padding: 24px;
+        font-size: 24px;
+
+      }
+      .but:hover{
+        background-color: #f1f1f1;
+        color: black;
+      }
+      .text{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 40px;
+
+      }
+      .ssd{
+        flex: 0 0 50%;
+        margin: 20px;
+      }
+      .text img{
+        width: 300px;
+      }
+      .ssd h1{
+        font-family: "Montserrat" sans-serif;
+        font-weight: 400;
+        font-size: 48px;
+      }
+      .ssd p{
+        font-size: 18px;
+      }
+      .cvet{
+        background-color: #f1f1f1;
+      }
+      .son {
+        text-align: center;
+      }
+      .free{
+        background-color: #0000008c;
+        color: white;
+        text-align: center;
+        padding: 80px;
+      }
+      .photo{
+        background-color: white;
+        text-align: center;
+        padding: 80px;        
+      }
+      .icon{
+        display: flex;
+        justify-content: center
+        
+      }
+      .cvb{
+        color: rgba(0, 0, 0, 0.349);
+
+      }
+      .dog {
+       background-color:#f1f1f1;
+       color: black;
+       padding: 20px;
+       
+      }
