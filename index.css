@@ -139,3 +139,37 @@ nav {
 .yellow {
   color: #fdc843;
 }
+.light {
+  background: #f3f8fd;
+}
+
+.frame {
+  border: 6px solid #fdc843;
+  width: 350px;
+  height: 430px;
+}
+
+.photo {
+  width: 350px;
+  height: 430px;
+  position: relative;
+  top: -20px;
+  left: -20px;
+}
+
+big {
+  font-size: 30px;
+}
+
+.card {
+  background: #1b3560;
+  color: white;
+  padding: 14px;
+  width: 340px;
+  font-size: 14px;
+}
+
+.qr {
+  width: 80px;
+  height: 80px;
+}
