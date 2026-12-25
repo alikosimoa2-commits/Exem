@@ -268,4 +268,53 @@ big {
   height: 45px;
   border-radius: 50%;
 }
+.posts article {
+  width: 290px;
+  text-align: left;
+  border: 1px solid #eee;
+  padding-bottom: 14px;
+}
+
+.posts h4, .posts p, .posts a {
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+.posts .img {
+  width: 100%;
+  height: 200px;
+}
+
+.posts .under {
+  border-color: #1b3560;
+}
+
+.news {
+  background: #fdc843;
+  padding: 40px;
+}
+
+.news h2::after {
+  background: #1b3560;
+}
+
+input {
+  padding: 12px;
+  border: none;
+}
+
+input[type="email"] {
+  width: 380px;
+  margin: 20px 12px 0 0;
+}
+ .send {
+  background: #1b3560;
+  color: white;
+  width: 140px;
+  cursor: pointer;
+}
+
+.send:hover {
+  opacity: 0.8;
+}
 
