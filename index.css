@@ -225,4 +225,18 @@ big {
   width: 320px;
   height: 380px;
 }
+.chapters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.chapters article {
+  width: 460px;
+  padding: 20px;
+  background: white;
+  font-size: 14px;
+}
 
