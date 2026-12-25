@@ -317,4 +317,25 @@ input[type="email"] {
 .send:hover {
   opacity: 0.8;
 }
+footer {
+  padding: 50px 80px 20px;
+  font-size: 14px;
+}
+
+.top {
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+.top > div {
+  width: 260px;
+}
+
+ul {
+  list-style: none;
+}
+footer .soc,
+footer .soc img{
+    background: transparent;
+}
 
